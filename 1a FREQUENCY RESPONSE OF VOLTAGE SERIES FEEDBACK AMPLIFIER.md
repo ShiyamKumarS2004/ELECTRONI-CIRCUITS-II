@@ -1,5 +1,5 @@
 ## Exp. No. 1(a)
-**Date:**  
+**Date:**  10.10.26
 ## FREQUENCY RESPONSE OF VOLTAGE SERIES FEEDBACK AMPLIFIER
 <img width="1117" height="1192" alt="image" src="https://github.com/user-attachments/assets/53877086-6a31-494a-a6ac-e5746cacd3db" />
 <img width="778" height="1074" alt="image" src="https://github.com/user-attachments/assets/264fbf03-f65b-47f2-9ea4-879fb75144ee" />
@@ -13,12 +13,14 @@
 <img width="617" height="393" alt="image" src="https://github.com/user-attachments/assets/77ad03ce-ee9e-4a7e-950b-eeaad0aaa300" />
 
 ## Tabulation
+<img width="1375" height="1600" alt="image" src="https://github.com/user-attachments/assets/b090ca21-bbea-404d-b2eb-688888964ef0" />
 
 
 ## Graph
+<img width="1530" height="1129" alt="image" src="https://github.com/user-attachments/assets/49d709ce-f741-451b-8233-115e9d4066bb" />
 
 
-## Sample images 
+
 
 
 ## **Result**
@@ -27,11 +29,11 @@ The following parameters are calculated:
 
 | S.No | Parameters | Without Feedback | With Feedback |
 |:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | = | = |
-| 2 | Upper cut-off frequency | = | = |
-| 3 | Bandwidth | \( BW = fh - fl = \) | \( BW = f'h - f'l = \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = \) | \( A'{v(mid)} = \) |
-| 5 | Gain at half power point |  |  |
+| 1 | Lower cut-off frequency | f1 = 0.28KHZ | f1" = 0.24KHZ |
+| 2 | Upper cut-off frequency | f2 = 1.4MHZ| f2" = 2.7MHZ |
+| 3 | Bandwidth | \( BW = fh - fl = 1.39MHZ \) | \( BW = f'h - f'l = 2.6MHZ \) |
+| 4 | Mid-band Gain | \( A{v(mid)} = 21\) | \( A'{v(mid)} = 17.09 \) |
+| 5 | Gain at half power point | 14.84  | 12.08  |
 ---
 **Conclusion:**  
 The frequency response of the voltage-series feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
