@@ -1,4 +1,4 @@
-## Exp. No. 1(a)
+## Exp. No. 1
 **Date:**  10.10.26
 ## FREQUENCY RESPONSE OF VOLTAGE SERIES FEEDBACK AMPLIFIER
 <img width="1117" height="1192" alt="image" src="https://github.com/user-attachments/assets/53877086-6a31-494a-a6ac-e5746cacd3db" />
