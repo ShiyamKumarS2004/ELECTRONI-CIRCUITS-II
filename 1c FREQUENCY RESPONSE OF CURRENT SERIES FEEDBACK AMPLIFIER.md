@@ -28,10 +28,10 @@
 
 
 ### **Result**
-
+---
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/9c07b218-dd47-462f-a2c3-a1b856ea3020" />
 
-
+---
 **Conclusion:**  
 The frequency response of the current series feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
 
