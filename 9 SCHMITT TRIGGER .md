@@ -20,5 +20,6 @@
 
 
 # Result
-Hence, the schmitt trigger output is verified using LTSpice.
+<img width="1530" height="926" alt="image" src="https://github.com/user-attachments/assets/0826a1ac-fcc5-4f19-a1c1-1be377e4f8e2" />
+
 
