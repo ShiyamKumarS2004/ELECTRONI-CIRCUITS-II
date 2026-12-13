@@ -13,6 +13,5 @@
 
 
 # Result
-Hence, the result of TUNED COLLECTOR OSCILLATOR is verified USING LTSPICE.
-
+<img width="1530" height="1255" alt="image" src="https://github.com/user-attachments/assets/7b4256a8-0009-4656-99e3-4a63f9591837" />
 
