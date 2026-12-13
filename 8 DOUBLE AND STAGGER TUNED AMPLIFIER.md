@@ -6,21 +6,19 @@
 
 # Circuit Diagram 
 # DOUBLE  TUNED AMPLIFIER 
-<img width="940" height="454" alt="image" src="https://github.com/user-attachments/assets/cc8218f0-5c28-4e1c-af47-49af5e1a5d6b" />
-
+<img width="1600" height="902" alt="image" src="https://github.com/user-attachments/assets/d290258d-8c26-4b78-9f59-827d62a7747d" />
 
 # STAGGER TUNED AMPLIFIER
-<img width="948" height="440" alt="image" src="https://github.com/user-attachments/assets/61c6c1fb-a1ff-4143-b356-bab85fe24a32" />
+<img width="1405" height="623" alt="image" src="https://github.com/user-attachments/assets/159cd854-920d-49c7-b2cd-98cde11d9fc0" />
 
 
 # Output Graph
 # DOUBLE  TUNED AMPLIFIER - output
-<img width="940" height="436" alt="image" src="https://github.com/user-attachments/assets/5be603f0-a00a-4d27-a0f9-d3b5065e327b" />
+<img width="1430" height="936" alt="image" src="https://github.com/user-attachments/assets/1bf31cb6-1aa8-4818-8595-753ed7a15665" />
 
 
 # STAGGER TUNED AMPLIFIER - output
-<img width="926" height="426" alt="image" src="https://github.com/user-attachments/assets/db373651-aadc-4f51-bc3c-ae63eefacbfa" />
-
+<img width="1296" height="861" alt="image" src="https://github.com/user-attachments/assets/7d6fdf1b-a59d-479b-88df-ce4d0ec8b5b1" />
 
 
 # Result
