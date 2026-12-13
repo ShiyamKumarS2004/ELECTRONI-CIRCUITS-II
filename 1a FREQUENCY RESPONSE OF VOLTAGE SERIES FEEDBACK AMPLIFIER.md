@@ -19,22 +19,16 @@
 ## Graph
 <img width="1530" height="1129" alt="image" src="https://github.com/user-attachments/assets/49d709ce-f741-451b-8233-115e9d4066bb" />
 
+## Sample images 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d97f3ac2-740a-41f7-8836-eaa091129459" />
 
 
 
 
 ## **Result**
-Thus, the **voltage series feedback amplifier** is designed and constructed.  
-The following parameters are calculated:
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d48b14ce-9a3f-4c5f-b69c-064f5d9fa05d" />
 
-| S.No | Parameters | Without Feedback | With Feedback |
-|:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | f1 = 0.28KHZ | f1" = 0.24KHZ |
-| 2 | Upper cut-off frequency | f2 = 1.4MHZ| f2" = 2.7MHZ |
-| 3 | Bandwidth | \( BW = fh - fl = 1.39MHZ \) | \( BW = f'h - f'l = 2.6MHZ \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = 21\) | \( A'{v(mid)} = 17.09 \) |
-| 5 | Gain at half power point | 14.84  | 12.08  |
----
+
 **Conclusion:**  
 The frequency response of the voltage-series feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
 
