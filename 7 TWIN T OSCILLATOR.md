@@ -5,13 +5,11 @@
 <img width="971" height="553" alt="image" src="https://github.com/user-attachments/assets/3d23d304-a2a9-466a-af4e-9badce4ac1f1" />
 
 # Circuit Diagram 
-<img width="948" height="440" alt="image" src="https://github.com/user-attachments/assets/3e6f53a7-3d5b-487e-bd6c-72a8e6f895d3" />
-
+<img width="1330" height="658" alt="image" src="https://github.com/user-attachments/assets/790e6b2c-8271-444c-9293-2ce26bec4411" />
 
 
 # Output Graph
-<img width="927" height="428" alt="image" src="https://github.com/user-attachments/assets/f342c87a-7795-421c-b0ed-08fa78ee5808" />
-
+<img width="1300" height="910" alt="image" src="https://github.com/user-attachments/assets/210f5e71-cbcb-4f21-8165-c9ecb39dce41" />
 
 
 # Result
