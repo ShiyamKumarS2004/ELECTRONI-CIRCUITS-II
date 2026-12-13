@@ -21,22 +21,16 @@
 # Graph
 <img width="1530" height="1161" alt="image" src="https://github.com/user-attachments/assets/f143ff39-8b92-48cd-89c8-a731b1eff383" />
 
+## Sample images
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/b983ab43-c79e-4d25-87a9-22aeeb1ab5d3" />
 
 
 
 
 ### **Result**
 
-Thus the current series  feedback amplifier is designed and constructed  and the following parameters are calculated.
-| S.No | Parameters | Without Feedback | With Feedback |
-|:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | f1 = 610HZ | f1" = 360KHZ |
-| 2 | Upper cut-off frequency | f2 = 470KHZ| f2" = 270KHZ |
-| 3 | Bandwidth | \( BW = fh - fl = 419.39KHZ \) | \( BW = f'h - f'l = 269.64KHZ \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = 12.88 \) | \( A'{v(mid)} = 8.40\) |
-| 5 | Gain at half power point | 9.40 | 5.93  |
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/9c07b218-dd47-462f-a2c3-a1b856ea3020" />
 
----
 
 **Conclusion:**  
 The frequency response of the current series feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
