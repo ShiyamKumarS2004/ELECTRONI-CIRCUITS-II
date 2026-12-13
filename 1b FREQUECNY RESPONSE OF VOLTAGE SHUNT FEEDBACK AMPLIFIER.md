@@ -21,23 +21,19 @@
 # Graph
 <img width="1530" height="1155" alt="image" src="https://github.com/user-attachments/assets/a818dc61-bc2a-4ce5-8d99-f8f12c67e145" />
 
+## Sample images
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/61045b22-9173-4b51-9c81-0de679b2d9dc" />
 
 
 
 
 ### **Result**
-
-Thus the voltage shunt feedback amplifier is designed and constructed  and the following parameters are calculated.
-| S.No | Parameters | Without Feedback | With Feedback |
-|:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | f1 = 0.45KHZ| f1" = 0.34KHZ|
-| 2 | Upper cut-off frequency | f2 = 500KHZ| f2" = 1.5MHZ |
-| 3 | Bandwidth | \( BW = fh - fl = 499.55KHZ \) | \( BW = f'h - f'l = 1499.63KHZ \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = 25.52\) | \( A'{v(mid)} = 19.40\) |
-| 5 | Gain at half power point | 18.04  | 13.71  |
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/07608370-7338-479e-a59b-1119945f32c2" />
 
 
----
+
+
+
 
 **Conclusion:**  
 The frequency response of the voltage-shunt feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
