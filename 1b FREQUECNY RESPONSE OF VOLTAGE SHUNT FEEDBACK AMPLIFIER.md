@@ -28,13 +28,14 @@
 
 
 ### **Result**
+---
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/07608370-7338-479e-a59b-1119945f32c2" />
 
 
 
 
 
-
+---
 **Conclusion:**  
 The frequency response of the voltage-shunt feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
 
