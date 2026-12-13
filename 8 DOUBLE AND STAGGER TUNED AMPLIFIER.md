@@ -22,5 +22,5 @@
 
 
 # Result
-Hence, the result of DOUBLE AND STAGGER TUNED AMPLIFIER USING LTSPICE.
+ <img width="1530" height="975" alt="image" src="https://github.com/user-attachments/assets/b884eb79-98ae-43ef-aa16-c5a80d043d10" />
 
