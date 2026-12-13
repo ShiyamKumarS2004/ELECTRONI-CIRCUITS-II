@@ -13,5 +13,5 @@
 
 
 # Result
-Hence, the result of TWIN T OSCILLATOR is verified USING LTSPICE
+<img width="1530" height="1002" alt="image" src="https://github.com/user-attachments/assets/990c115f-73e3-4c04-b543-9fa0123bdd2e" />
 
