@@ -20,23 +20,17 @@
 # Graph
 <img width="1530" height="1087" alt="image" src="https://github.com/user-attachments/assets/319333d4-e7df-420c-95a7-d0a273bd6e16" />
 
+## Sample images 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1a20d12b-3a03-4d7a-8427-e3c4b723be34" />
 
 
 
 
 ### **Result**
-
-Thus the current shunt feedback amplifier is designed and constructed  and the following parameters are calculated.
-| S.No | Parameters | Without Feedback | With Feedback |
-|:----:|-------------|:----------------:|:--------------:|
-| 1 | Lower cut-off frequency | f1 = 470HZ | f1" = 430HZ |
-| 2 | Upper cut-off frequency | f2 = 220HZ | f2" = 1.1MHZ|
-| 3 | Bandwidth | \( BW = fh - fl = 219.53KHZ \) | \( BW = f'h - f'l = 1.09MHZ \) |
-| 4 | Mid-band Gain | \( A{v(mid)} = 8.40 \) | \( A'{v(mid)} = 3.35\) |
-| 5 | Gain at half power point | 5.93 | 2.36 |
+---
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/757fef8e-34bf-4898-99fe-0c15c4769728" />
 
 ---
-
 **Conclusion:**  
 The frequency response of the current shunt feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
 
