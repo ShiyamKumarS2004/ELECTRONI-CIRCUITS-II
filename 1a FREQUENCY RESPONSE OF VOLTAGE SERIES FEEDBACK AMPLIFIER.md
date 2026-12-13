@@ -28,7 +28,7 @@
 ## **Result**
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/d48b14ce-9a3f-4c5f-b69c-064f5d9fa05d" />
 
-
+---
 **Conclusion:**  
 The frequency response of the voltage-series feedback amplifier was studied. It was observed that the **gain decreases** while the **bandwidth increases** when negative feedback is applied, confirming the theoretical expectations.
 
